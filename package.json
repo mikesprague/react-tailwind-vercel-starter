@@ -59,7 +59,7 @@
     "cz-git": "1.14.1",
     "globals": "17.14.0",
     "oxfmt": "0.80.0",
-    "oxlint": "1.95.0",
+    "oxlint": "1.96.0",
     "tailwindcss": "4.3.5",
     "typescript": "6.0.3",
     "vercel": "68.0.0",
